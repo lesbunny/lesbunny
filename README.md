@@ -1,6 +1,8 @@
 <p align="center">
   <a href="https://lesbunny.github.io/">
-    <img src="https://raw.githubusercontent.com/lesbunny/lesbunny/main/assets/bunny-field.svg" alt="Visit Kira's website — a little meadow with tiny hopping bunnies and an animated lesbian-pride glow badge" width="100%">
+    <img src="https://raw.githubusercontent.com/lesbunny/lesbunny/main/lopunny-dance.gif"
+         alt="Click the dancing Lopunny to visit my website"
+         width="100%">
   </a>
 </p>
 

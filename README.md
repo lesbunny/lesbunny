@@ -2,7 +2,7 @@
   <a href="https://lesbunny.github.io/">
     <img src="https://raw.githubusercontent.com/lesbunny/lesbunny/main/lopunny-dance.gif"
          alt="Click the dancing Lopunny to visit my website"
-         width="100%">
+         width="420">
   </a>
 </p>
 

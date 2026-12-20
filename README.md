@@ -7,5 +7,5 @@
 </p>
 
 <p align="center">
-  <sub>𐙚 about me thing bc who needs strawpage press on bunnies ♡</sub>
+  <sub>Click the dancing Lopunny to go to my website</sub>
 </p>
